@@ -1,1 +1,1 @@
-End of page
+Footer page
